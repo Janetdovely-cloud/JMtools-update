@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "notes": "JMtools 更新包（保留既有設定、歷史紀錄與 AI 模型）",
+  "parts": [
+    "JMtools_update.zip.001",
+    "JMtools_update.zip.002",
+    "JMtools_update.zip.003"
+  ]
+}
